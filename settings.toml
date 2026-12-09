@@ -154,6 +154,15 @@ category = "Data journalism"
 outlet = "Richmond Confidential"
 
 [[work]]
+title = "More Than A Fluffy Friend"
+description = "Interactive story on why pet rabbits end up in Bay Area shelters, with a budget game, data charts and a shelter map."
+url = "https://daisydayoungyoo.github.io/rabbit-abandonment/"
+image = "media/work/rabbit.heic"
+date = "December 2026"
+category = "Data journalism"
+outlet = ""
+
+[[work]]
 title = "Photojournalism Assignment"
 description = "Photo assignment from UC Berkeley Journalism School."
 date = "September 2026"
