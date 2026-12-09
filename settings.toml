@@ -144,14 +144,6 @@ date = "November 2026"
 category = "Sports Journalism"
 outlet = "Oaklandnorth"
 
-[[work]]
-title = "Richmond bus riders could lose early and late service if transit tax fails"
-description = "A data-driven look at how AC Transit’s contingency plan would cut early-morning and evening bus service in Richmond if the Measure RTM transit tax failed, built on an analysis of the agency’s schedule data and interviews with riders who rely on the bus."
-url = "https://richmondconfidential.org/2026/11/01/richmond-bus-riders-could-lose-early-and-late-service-if-transit-tax-fails/"
-image = "media/work/actransit.HEIC"
-date = "November 2026"
-category = "Data journalism"
-outlet = "Richmond Confidential"
 
 [[work]]
 title = "More Than A Fluffy Friend"
@@ -161,6 +153,16 @@ image = "media/work/rabbit.heic"
 date = "December 2026"
 category = "Data journalism"
 outlet = ""
+
+[[work]]
+title = "Richmond bus riders could lose early and late service if transit tax fails"
+description = "A data-driven look at how AC Transit’s contingency plan would cut early-morning and evening bus service in Richmond if the Measure RTM transit tax failed, built on an analysis of the agency’s schedule data and interviews with riders who rely on the bus."
+url = "https://richmondconfidential.org/2026/11/01/richmond-bus-riders-could-lose-early-and-late-service-if-transit-tax-fails/"
+image = "media/work/actransit.HEIC"
+date = "November 2026"
+category = "Data journalism"
+outlet = "Richmond Confidential"
+
 
 [[work]]
 title = "Photojournalism Assignment"
