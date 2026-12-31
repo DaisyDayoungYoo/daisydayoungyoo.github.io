@@ -109,6 +109,35 @@ footer = ""
 # ── Published stories: give them a url and they link out ────
 
 [[work]]
+title = "More Than A Fluffy Friend"
+description = "Interactive story on why pet rabbits end up in Bay Area shelters, with a budget game, data charts and a shelter map."
+url = "https://daisydayoungyoo.github.io/rabbit-abandonment/"
+image = "media/work/rabbit.heic"
+date = "December 2026"
+category = "Data journalism"
+outlet = ""
+
+[[work]]
+title = "Richmond startups raised millions. Most of the money went to companies that left or closed."
+description = "A data-driven investigation into Richmond’s startup ecosystem, analyzing $335 million in fundraising through SEC filings and examining why most of the capital went to companies that relocated or shut down. Originally published in Richmond Confidential and republished by Richmondside."
+url = "https://richmondside.org/author/daisy-dayoung-yoo-richmond-confidential/"
+image = "media/work/RichmondCivicPlaza_Drone-6-scaled.jpg.webp"
+date = "December 2026"
+category = "Data journalism"
+outlet = "Richmondside"
+
+
+[[work]]
+title = "Richmond bus riders could lose early and late service if transit tax fails"
+description = "A data-driven look at how AC Transit’s contingency plan would cut early-morning and evening bus service in Richmond if the Measure RTM transit tax failed, built on an analysis of the agency’s schedule data and interviews with riders who rely on the bus."
+url = "https://richmondconfidential.org/2026/11/01/richmond-bus-riders-could-lose-early-and-late-service-if-transit-tax-fails/"
+image = "media/work/actransit.HEIC"
+date = "November 2026"
+category = "Data journalism"
+outlet = "Richmond Confidential"
+
+
+[[work]]
 title = "Keyonte George Is Emerging as Key Playmaker for Jazz"
 description = "Analyzed Keyonte George’s emergence as the Utah Jazz’s primary playmaker, highlighting his increased offensive responsibility, improved decision-making, and growing leadership."
 url = "https://sports.yahoo.com/article/keyonte-george-emerging-key-playmaker-230904697.html"
@@ -143,35 +172,6 @@ image = "media/work/oakland.JPG"
 date = "November 2026"
 category = "Sports Journalism"
 outlet = "Oaklandnorth"
-
-
-[[work]]
-title = "More Than A Fluffy Friend"
-description = "Interactive story on why pet rabbits end up in Bay Area shelters, with a budget game, data charts and a shelter map."
-url = "https://daisydayoungyoo.github.io/rabbit-abandonment/"
-image = "media/work/rabbit.heic"
-date = "December 2026"
-category = "Data journalism"
-outlet = ""
-
-[[work]]
-title = "Richmond startups raised millions. Most of the money went to companies that left or closed."
-description = "A data-driven investigation into Richmond’s startup ecosystem, analyzing $335 million in fundraising through SEC filings and examining why most of the capital went to companies that relocated or shut down. Originally published in Richmond Confidential and republished by Richmondside."
-url = "https://richmondside.org/author/daisy-dayoung-yoo-richmond-confidential/"
-image = "media/work/RichmondCivicPlaza_Drone-6-scaled.jpg.webp"
-date = "December 2026"
-category = "Data journalism"
-outlet = "Richmondside"
-
-
-[[work]]
-title = "Richmond bus riders could lose early and late service if transit tax fails"
-description = "A data-driven look at how AC Transit’s contingency plan would cut early-morning and evening bus service in Richmond if the Measure RTM transit tax failed, built on an analysis of the agency’s schedule data and interviews with riders who rely on the bus."
-url = "https://richmondconfidential.org/2026/11/01/richmond-bus-riders-could-lose-early-and-late-service-if-transit-tax-fails/"
-image = "media/work/actransit.HEIC"
-date = "November 2026"
-category = "Data journalism"
-outlet = "Richmond Confidential"
 
 
 #[[work]]
